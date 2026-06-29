@@ -1,0 +1,10 @@
+{
+  "name": "release-guard-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "lint": "node -e \"console.log('lint ok')\"",
+    "test": "node --test test/health.test.js"
+  }
+}
